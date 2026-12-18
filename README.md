@@ -220,8 +220,10 @@ with the field names to standard output. To add support for the type, change `te
   through the bridge do not show in the Muse app.
 - Muse can do actions on your connected accounts, for example post to Instagram. Your prompt is
   the instruction. Read your prompt before you send it.
-- WhatsApp can log out a linked device at any time. Then `/health` shows `connected: false`, and
-  you must scan a new QR code.
+- WhatsApp logs out linked devices that are not used for some weeks. Guides that quote WhatsApp
+  Help give 30 days for an idle linked device, and 14 days if you do not open WhatsApp on your
+  phone. Then `/health` shows `connected: false`, and you must scan a new QR code. Send a prompt
+  from time to time to keep the link active.
 
 ## Tests
 
