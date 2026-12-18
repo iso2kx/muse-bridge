@@ -1,0 +1,12 @@
+# Bridge data: never commit
+wa.db
+wa.db-*
+muse-chat.jsonl
+files/
+*.log
+
+# Build output
+muse-bridge
+muse-bridge.exe
+*.bak*
+__pycache__/
